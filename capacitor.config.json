@@ -1,5 +1,12 @@
 {
   "appId": "pl.justpackit.app",
   "appName": "Just Pack It",
-  "webDir": "dist"
+  "webDir": "dist",
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "LIGHT",
+      "backgroundColor": "#FFFFFF"
+    }
+  }
 }
