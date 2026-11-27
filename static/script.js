@@ -66,6 +66,101 @@ function saveCustomList() {
         JSON.stringify(customListData)
     );
 }
+async function exportNativePDF(
+    categories = customListData.categories,
+    subtitle = "Moja własna lista wyprawkowa"
+) {
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+
+    // Wczytanie czcionki z polskimi znakami
+    const response = await fetch("static/fonts/Roboto-Regular.ttf");
+
+    if (!response.ok) {
+        throw new Error("Nie udało się wczytać czcionki.");
+    }
+
+    const buffer = await response.arrayBuffer();
+    const bytes = new Uint8Array(buffer);
+
+    let binary = "";
+
+    for (const byte of bytes) {
+        binary += String.fromCharCode(byte);
+    }
+
+    doc.addFileToVFS("Roboto-Regular.ttf", btoa(binary));
+    doc.addFont("Roboto-Regular.ttf", "Roboto", "normal");
+    doc.setFont("Roboto");
+
+    let y = 20;
+
+    doc.setFontSize(20);
+    doc.setTextColor(96, 121, 101);
+    doc.text("Just Pack It", 15, y);
+
+    y += 10;
+
+    doc.setFontSize(14);
+    doc.text(subtitle, 15, y);
+
+    y += 15;
+
+    function ensureSpace(height) {
+        if (y + height > 280) {
+            doc.addPage();
+            y = 20;
+        }
+    }
+
+    categories.forEach(function (category)  {
+        ensureSpace(20);
+
+        doc.setFontSize(14);
+        doc.setTextColor(96, 121, 101);
+        doc.text(category.name, 15, y);
+
+        y += 10;
+
+        doc.setFontSize(11);
+        doc.setTextColor(51, 51, 51);
+
+        (category.items || []).forEach(function (item) {
+            const lines = doc.splitTextToSize(item.name, 170);
+
+            ensureSpace(lines.length * 5 + 4);
+
+            doc.rect(15, y - 3, 3.5, 3.5);
+
+            if (item.checked) {
+                doc.line(15.5, y - 1.5, 16.5, y);
+                doc.line(16.5, y, 18, y - 2.5);
+            }
+
+            doc.text(lines, 22, y);
+
+            y += lines.length * 5 + 4;
+        });
+
+        y += 8;
+    });
+
+    const base64 = doc.output("datauristring").split(",")[1];
+
+    const { Filesystem, Share } = window.Capacitor.Plugins;
+
+    const file = await Filesystem.writeFile({
+        path: "Just-Pack-It-lista.pdf",
+        data: base64,
+        directory: "CACHE"
+    });
+
+    await Share.share({
+        title: "Moja lista — Just Pack It",
+        files: [file.uri],
+        dialogTitle: "Udostępnij listę wyprawkową"
+    });
+}
 // =========================
 // EKSPORT WŁASNEJ LISTY DO PDF
 // =========================
@@ -78,7 +173,18 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
     }
 
-    customPrintButton.addEventListener("click", function () {
+    customPrintButton.addEventListener("click", async function () {
+
+    if (window.Capacitor?.getPlatform() === "ios") {
+        try {
+            await exportNativePDF();
+        } catch (error) {
+            console.error("Błąd eksportu PDF:", error);
+            alert("Nie udało się zapisać PDF. Spróbuj ponownie.");
+        }
+
+        return;
+    }
         const escapeHtml = function (value) {
             return String(value).replace(/[&<>"']/g, function (char) {
                 return {
@@ -2630,12 +2736,50 @@ addItemForm.addEventListener(
 ========================= */
 
 if (printListButton) {
-    printListButton.addEventListener(
-        "click",
-        function () {
-            window.print();
+    printListButton.addEventListener("click", async function () {
+        if (window.Capacitor?.getPlatform() === "ios") {
+            try {
+                const visibleItems = getVisibleItems();
+
+                const categoryNames = [
+                    "Dokumenty",
+                    "Dla Mamy",
+                    "Cesarskie cięcie",
+                    "Dla Maluszka",
+                    "Dla Taty"
+                ];
+
+                const categories = categoryNames.map(function (name) {
+                    return {
+                        name: name,
+                        items: visibleItems
+                            .filter(item => item.kategoria === name)
+                            .sort((a, b) =>
+                                Number(b.przypiete === true) -
+                                Number(a.przypiete === true)
+                            )
+                            .map(item => ({
+                                name: item.nazwa,
+                                checked: item.spakowane === true
+                            }))
+                    };
+                }).filter(category => category.items.length > 0);
+
+                await exportNativePDF(
+                    categories,
+                    "Moja lista do szpitala"
+                );
+
+            } catch (error) {
+                console.error("Błąd eksportu PDF:", error);
+                alert("Nie udało się zapisać PDF.");
+            }
+
+            return;
         }
-    );
+
+        window.print();
+    });
 }
 
 
