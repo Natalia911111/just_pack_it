@@ -2979,15 +2979,12 @@ wizardForm.addEventListener(
 
         saveProfile(userProfile);
 
-        items = copyInitialItems(
-            userProfile.hospitalName
-        );
+        items = loadItems();
 
         saveItems(items);
 
         showPackingApp();
-    }
-);
+        });
 
 /* OBSŁUGA PRZYCISKU ZMIEŃ USTAWIENIA */
 
