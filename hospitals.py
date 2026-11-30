@@ -28518,6 +28518,254 @@ LISTA_KOSZALIN = [
     }
 ]
 
+LISTA_SULECIN = [
+    # =========================
+    # DOKUMENTY
+    # =========================
+
+    {
+        "id": "dokumenty-1",
+        "nazwa": "Karta przebiegu ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-2",
+        "nazwa": "Dowód tożsamości",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-3",
+        "nazwa": "Skierowanie do szpitala – nie jest wymagane, ale warto mieć",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-4",
+        "nazwa": "Numer NIP pracodawcy lub własny przy prowadzeniu działalności gospodarczej",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-5",
+        "nazwa": "Plan porodu",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-6",
+        "nazwa": "Oryginał wyniku grupy krwi i czynnika Rh",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-7",
+        "nazwa": "Wynik posiewu GBS z przedsionka pochwy i odbytu po 35. tygodniu ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-8",
+        "nazwa": "Wszystkie wyniki badań USG wykonane w obecnej ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "dokumenty-9",
+        "nazwa": "Inne istotne wyniki badań i konsultacji medycznych",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MAMY
+    # =========================
+
+    {
+        "id": "mama-1",
+        "nazwa": "Telefon z własną muzyką",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-2",
+        "nazwa": "Ładowarka do telefonu",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-3",
+        "nazwa": "Niegazowana woda mineralna",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-4",
+        "nazwa": "Koszula z rozcięciem, wygodna do karmienia",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-5",
+        "nazwa": "Majtki – najlepiej siatkowe, jednorazowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-6",
+        "nazwa": "Przybory toaletowe i kosmetyki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-7",
+        "nazwa": "Klapki pod prysznic",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-8",
+        "nazwa": "Ręczniki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-9",
+        "nazwa": "Podpaski poporodowe, np. Bella",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-10",
+        "nazwa": "Ręczniki papierowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-11",
+        "nazwa": "Podkłady na łóżko",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-12",
+        "nazwa": "Papier toaletowy",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-13",
+        "nazwa": "Tantum Rossa",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-14",
+        "nazwa": "Staniki do karmienia",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-15",
+        "nazwa": "Wkładki laktacyjne",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-16",
+        "nazwa": "Sztućce",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-17",
+        "nazwa": "Kubek",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-18",
+        "nazwa": "Długopis",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "mama-19",
+        "nazwa": "Ubranie dla mamy na powrót do domu",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MALUSZKA
+    # =========================
+
+    {
+        "id": "maluszek-1",
+        "nazwa": "Pieluchy jednorazowe w najmniejszym rozmiarze",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "maluszek-2",
+        "nazwa": "Niedrapki – rękawiczki dla dziecka",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "maluszek-3",
+        "nazwa": "Mokre chusteczki",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "maluszek-4",
+        "nazwa": "Ubranko dla dziecka odpowiednie do pogody na powrót do domu",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "maluszek-5",
+        "nazwa": "Fotelik samochodowy dla noworodka",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    }
+]
+
 
 
 
@@ -30118,7 +30366,28 @@ SZPITALE_INFO = {
         ],
         "warto_wiedziec_zrodlo": "https://www.swk.med.pl/dlapacjenta"
     },
-
+    "Szpital Powiatowy im. dr Henryka Jordana w Sulęcinie": {
+        "zapewnia": [],
+        "warto_wiedziec": [
+            "📍 Adres: ul. Wincentego Witosa 7, 69-200 Sulęcin",
+            "☎️ Oddział Położniczo-Ginekologiczny: 95 755 9529",
+            "☎️ Dyżurka lekarska: 95 755 9516",
+            "☎️ Sala porodowa: 95 755 9574",
+            "👨‍👩‍👧 Szpital umożliwia porody rodzinne",
+            "💕 Możliwy jest przedłużony pobyt osoby towarzyszącej po porodzie",
+            "🛏️ Oddział działa w systemie rooming-in – mama przebywa z dzieckiem",
+            "🧘 Sale porodowe wyposażone są w drabinki, piłki i worki Sako",
+            "💆 Dostępne są farmakologiczne i niefarmakologiczne metody łagodzenia bólu porodowego",
+            "🤱 Szpital wspiera kontakt skóra do skóry i karmienie piersią",
+            "🏥 Na oddziale znajduje się osobna sala operacyjna do cięć cesarskich",
+            "💕 Jeśli nie ma przeciwwskazań, kontakt skóra do skóry może rozpocząć się już na sali cięć cesarskich",
+            "🎓 Przy szpitalu działa Szkoła Rodzenia",
+            "📅 Organizowane są Dni Otwarte porodówki",
+            "🧺 Wszystkie rzeczy do wyprawki, również nowe, powinny zostać uprzednio wyprane",
+            "🌐 Oficjalna strona: https://szpital-sulecin.pl"
+        ],
+        "warto_wiedziec_zrodlo": "Oficjalna strona SPZOZ w Sulęcinie – Oddział Położniczo-Ginekologiczny rooming-in oraz oficjalna wyprawka: https://szpital-sulecin.pl/wp-content/uploads/2025/07/WYPRAWKA-BP.pdf"
+    },
 
 }
 
@@ -30234,6 +30503,7 @@ SZPITALE = {
     "Pleszewskie Centrum Medyczne w Pleszewie": LISTA_PLESZEW,
     "SPZOZ Nr 1 w Bełżycach": LISTA_BELZYCE,
     "Szpital Wojewódzki w Koszalinie": LISTA_KOSZALIN,
+    "Szpital Powiatowy im. dr Henryka Jordana w Sulęcinie": LISTA_SULECIN,
 
 }
 

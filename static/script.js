@@ -1732,6 +1732,9 @@ function getHospitalNameInGenitive(hospitalName) {
         "Szpital Wojewódzki w Koszalinie":
             "Szpitala Wojewódzkiego w Koszalinie",
 
+        "Szpital Powiatowy im. dr Henryka Jordana w Sulęcinie":
+            "Szpitala Powiatowego im. dr. Henryka Jordana w Sulęcinie",
+
     };
 
     return hospitalNames[hospitalName] || hospitalName;
