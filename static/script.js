@@ -1735,6 +1735,9 @@ function getHospitalNameInGenitive(hospitalName) {
         "Szpital Powiatowy im. dr Henryka Jordana w Sulęcinie":
             "Szpitala Powiatowego im. dr. Henryka Jordana w Sulęcinie",
 
+        "Katowickie Centrum Onkologii":
+            "Katowickiego Centrum Onkologii",
+
     };
 
     return hospitalNames[hospitalName] || hospitalName;

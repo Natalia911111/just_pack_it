@@ -28766,7 +28766,360 @@ LISTA_SULECIN = [
     }
 ]
 
+# =====================================
+# KATOWICKIE CENTRUM ONKOLOGII
+# =====================================
 
+LISTA_KCO = [
+
+    # =========================
+    # DOKUMENTY
+    # =========================
+
+    {
+        "id": "kco-dokumenty-1",
+        "nazwa": "Dowód osobisty",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-dokumenty-2",
+        "nazwa": "Karta ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-dokumenty-3",
+        "nazwa": "Oryginał potwierdzonego wyniku grupy krwi",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-dokumenty-4",
+        "nazwa": "Wynik badania GBS",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-dokumenty-5",
+        "nazwa": "Wyniki badań wykonanych w ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-dokumenty-6",
+        "nazwa": "Wyniki badań prenatalnych",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-dokumenty-7",
+        "nazwa": "Oświadczenie o uznaniu ojcostwa – dla rodziców niebędących małżeństwem",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-dokumenty-8",
+        "nazwa": "Plan porodu",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MAMY
+    # =========================
+
+    {
+        "id": "kco-mama-1",
+        "nazwa": "Koszule nocne do karmienia – minimum 2 sztuki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-2",
+        "nazwa": "Koszula do porodu",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-3",
+        "nazwa": "Biustonosz do karmienia",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-4",
+        "nazwa": "Wkładki laktacyjne",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-5",
+        "nazwa": "Maść na brodawki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-6",
+        "nazwa": "Przybory toaletowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-7",
+        "nazwa": "Klapki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-8",
+        "nazwa": "Szlafrok",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-9",
+        "nazwa": "Ręczniki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-10",
+        "nazwa": "Majtki poporodowe bawełniane lub siateczkowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-11",
+        "nazwa": "Podkłady poporodowe 90 × 60 cm – około 20 sztuk",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-12",
+        "nazwa": "Wkładki poporodowe – minimum 30 sztuk",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-13",
+        "nazwa": "Woda niegazowana",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-14",
+        "nazwa": "Talerzyk, kubek i sztućce",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-15",
+        "nazwa": "Ładowarka do telefonu",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-16",
+        "nazwa": "Glukometr – w przypadku cukrzycy",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-17",
+        "nazwa": "Leki przyjmowane na stałe – jeżeli dotyczy",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # Dodatkowe rzeczy – opcjonalnie
+
+    {
+        "id": "kco-mama-18",
+        "nazwa": "Ulubione olejki – opcjonalnie",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-19",
+        "nazwa": "Laktator – opcjonalnie",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-20",
+        "nazwa": "Termofor – opcjonalnie",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-21",
+        "nazwa": "Głośnik bezprzewodowy i playlista do porodu – opcjonalnie",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-22",
+        "nazwa": "Słuchawki – opcjonalnie",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # Mała torba na salę porodową
+
+    {
+        "id": "kco-mama-23",
+        "nazwa": "Mała materiałowa torba na salę porodową (poród naturalny)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-24",
+        "nazwa": "Do małej torby: około 10 podkładów 90 × 60 cm",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-25",
+        "nazwa": "Do małej torby: 10 wkładek poporodowych",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-26",
+        "nazwa": "Do małej torby: woda niegazowana w małych butelkach lub z dzióbkiem",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-27",
+        "nazwa": "Do małej torby: żelki, landrynki lub lizaki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-28",
+        "nazwa": "Do małej torby: ręcznik, przybory toaletowe i klapki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-29",
+        "nazwa": "Do małej torby: skarpetki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-mama-30",
+        "nazwa": "Do małej torby: pomadka ochronna do ust",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MALUSZKA
+    # =========================
+
+    {
+        "id": "kco-maluszek-1",
+        "nazwa": "Pieluszki jednorazowe",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-maluszek-2",
+        "nazwa": "Chusteczki nawilżane",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-maluszek-3",
+        "nazwa": "Komplet ubranek na wyjście ze szpitala – 1 zestaw",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-maluszek-4",
+        "nazwa": "Do małej torby na porodówkę: 5 pieluszek jednorazowych",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-maluszek-5",
+        "nazwa": "Do małej torby na porodówkę: chusteczki nawilżane dla noworodka",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA TATY
+    # =========================
+
+    {
+        "id": "kco-tata-1",
+        "nazwa": "Przekąski dla siebie i mamy",
+        "kategoria": "Dla Taty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-tata-2",
+        "nazwa": "Czyste ubranie na zmianę",
+        "kategoria": "Dla Taty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "kco-tata-3",
+        "nazwa": "Klapki",
+        "kategoria": "Dla Taty",
+        "spakowane": False,
+        "przypiete": False
+    }
+]
 
 
 
@@ -30388,6 +30741,21 @@ SZPITALE_INFO = {
         ],
         "warto_wiedziec_zrodlo": "Oficjalna strona SPZOZ w Sulęcinie – Oddział Położniczo-Ginekologiczny rooming-in oraz oficjalna wyprawka: https://szpital-sulecin.pl/wp-content/uploads/2025/07/WYPRAWKA-BP.pdf"
     },
+    "Katowickie Centrum Onkologii": {
+        "zapewnia": [],
+        "warto_wiedziec": [
+            "📍 Adres porodówki: ul. Raciborska 27, 40-074 Katowice",
+            "☎️ Blok porodowy: 32 420 03 11",
+            "☎️ Oddział położniczy: 32 420 03 25",
+            "👨‍👩‍👧 Możliwość porodu z osobą towarzyszącą",
+            "👜 Szpital zaleca przygotowanie dwóch toreb – głównej oraz mniejszej na salę porodową",
+            "🤰 Do porodu naturalnego należy przygotować osobną małą torbę materiałową",
+            "👶 Należy przygotować jeden komplet ubranek dla dziecka na wyjście ze szpitala",
+            "📧 Kontakt: szpital@kco.katowice.pl",
+            "🌐 Oficjalna strona: https://www.kco.katowice.pl"
+        ],
+        "warto_wiedziec_zrodlo": "https://www.kco.katowice.pl/media/media/oddzialy/oddzial_ginekologiczno_polozniczy_z_pododdzialem_ginekologii_onkologicznej/dokumenty/KCO_torba_do_porodu.pdf"
+    },
 
 }
 
@@ -30504,6 +30872,7 @@ SZPITALE = {
     "SPZOZ Nr 1 w Bełżycach": LISTA_BELZYCE,
     "Szpital Wojewódzki w Koszalinie": LISTA_KOSZALIN,
     "Szpital Powiatowy im. dr Henryka Jordana w Sulęcinie": LISTA_SULECIN,
+    "Katowickie Centrum Onkologii": LISTA_KCO,
 
 }
 
