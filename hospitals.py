@@ -29120,7 +29120,224 @@ LISTA_KCO = [
         "przypiete": False
     }
 ]
+# =====================================
+# WOJEWÓDZKI SZPITAL SPECJALISTYCZNY
+# IM. MARII SKŁODOWSKIEJ-CURIE W ZGIERZU
+# =====================================
 
+LISTA_ZGIERZ = [
+
+    # =========================
+    # DOKUMENTY
+    # =========================
+
+    {
+        "id": "zgierz-dokumenty-1",
+        "nazwa": "Karta ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-dokumenty-2",
+        "nazwa": "Wynik badania grupy krwi i czynnika Rh (przy Rh ujemnym również badanie przeciwciał anty-Rh)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-dokumenty-3",
+        "nazwa": "Aktualne wyniki badań (HBS, HIV, HCV, WR, GBS)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-dokumenty-4",
+        "nazwa": "Dokument tożsamości",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-dokumenty-5",
+        "nazwa": "Skierowanie do szpitala (opcjonalnie)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MAMY
+    # =========================
+
+    {
+        "id": "zgierz-mama-1",
+        "nazwa": "Kosmetyki do higieny osobistej",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-2",
+        "nazwa": "Szare mydło",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-3",
+        "nazwa": "Ręczniki – minimum 2, w tym jeden mały, najlepiej w ciemnym kolorze",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-4",
+        "nazwa": "Ręczniki papierowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-5",
+        "nazwa": "Podpaski poporodowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-6",
+        "nazwa": "Podkłady jednorazowe na łóżko",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-7",
+        "nazwa": "Wkładki laktacyjne",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-8",
+        "nazwa": "Talerz, kubek i sztućce",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-9",
+        "nazwa": "Koszule bawełniane do karmienia – 1–2 szt.",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-10",
+        "nazwa": "Majtki jednorazowe z flizeliny",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-11",
+        "nazwa": "Biustonosz do karmienia",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-12",
+        "nazwa": "Kapcie",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-13",
+        "nazwa": "Klapki pod prysznic",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-mama-14",
+        "nazwa": "Szlafrok",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MALUSZKA
+    # =========================
+
+    {
+        "id": "zgierz-maluch-1",
+        "nazwa": "Komplety ubranek – 4 komplety (body, koszulki, kaftaniki, śpioszki, pajacyki)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-2",
+        "nazwa": "Czapeczki – 2 szt.",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-3",
+        "nazwa": "Pieluszki tetrowe – 4 szt.",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-4",
+        "nazwa": "Pieluszki flanelowe – 4 szt.",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-5",
+        "nazwa": "Skarpetki",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-6",
+        "nazwa": "Kocyk, becik",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-7",
+        "nazwa": "Pieluszki jednorazowe",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-8",
+        "nazwa": "Chusteczki nawilżane",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "zgierz-maluch-9",
+        "nazwa": "Krem ochronny do pupy",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+]
 
 
 
@@ -30756,6 +30973,31 @@ SZPITALE_INFO = {
         ],
         "warto_wiedziec_zrodlo": "https://www.kco.katowice.pl/media/media/oddzialy/oddzial_ginekologiczno_polozniczy_z_pododdzialem_ginekologii_onkologicznej/dokumenty/KCO_torba_do_porodu.pdf"
     },
+    "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej-Curie w Zgierzu": {
+        "zapewnia": [
+            "Laktatory",
+            "Kompletna wyprawka dla mamy i dziecka w przypadku przyjęcia w trybie nagłym"
+        ],
+        "warto_wiedziec": [
+            "📍 Adres: ul. Parzęczewska 35, 95-100 Zgierz",
+            "☎️ Sala porodowa: 42 714 42 54",
+            "☎️ Oddział położniczy: 42 714 43 53",
+            "☎️ Szkoła Rodzenia: 500 112 765",
+            "🏥 Oddział neonatologiczny posiada II stopień referencyjności",
+            "👨‍👩‍👧 Szpital umożliwia porody rodzinne",
+            "💕 Możliwość kangurowania noworodka przez tatę lub osobę bliską",
+            "🛏️ Oddział działa w systemie rooming-in – mama przebywa razem z dzieckiem",
+            "🚿 Sale jedno- i dwuosobowe z zapleczem sanitarnym i stanowiskiem do pielęgnacji noworodka",
+            "💉 Dostępne jest znieczulenie zewnątrzoponowe oraz wziewne",
+            "🧘 Dostępne są piłki, worki Sako i prysznic jako niefarmakologiczne metody łagodzenia bólu",
+            "🤱 Całodobowa pomoc doradcy laktacyjnego",
+            "🎓 Przy szpitalu działa Szkoła Rodzenia",
+            "🧺 Wszystkie ubranka dla dziecka powinny być wcześniej wyprane i wyprasowane",
+            "📧 Kontakt z oddziałem: ginekologia@wss.zgierz.pl",
+            "🌐 Oficjalna strona: https://szpital.zgierz.pl"
+        ],
+        "warto_wiedziec_zrodlo": "https://szpital.zgierz.pl/oddzial-ginekologiczno-polozniczy"
+    },
 
 }
 
@@ -30873,6 +31115,7 @@ SZPITALE = {
     "Szpital Wojewódzki w Koszalinie": LISTA_KOSZALIN,
     "Szpital Powiatowy im. dr Henryka Jordana w Sulęcinie": LISTA_SULECIN,
     "Katowickie Centrum Onkologii": LISTA_KCO,
+    "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej-Curie w Zgierzu": LISTA_ZGIERZ,
 
 }
 

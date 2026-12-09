@@ -1738,6 +1738,9 @@ function getHospitalNameInGenitive(hospitalName) {
         "Katowickie Centrum Onkologii":
             "Katowickiego Centrum Onkologii",
 
+        "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej-Curie w Zgierzu":
+            "Wojewódzkiego Szpitala Specjalistycznego im. Marii Skłodowskiej-Curie w Zgierzu",
+
     };
 
     return hospitalNames[hospitalName] || hospitalName;
