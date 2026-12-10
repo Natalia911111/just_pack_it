@@ -29338,6 +29338,571 @@ LISTA_ZGIERZ = [
         "przypiete": False
     },
 ]
+# =====================================
+# SZPITAL WOJEWÓDZKI W SIEDLCACH
+# =====================================
+
+LISTA_SIEDLCE_WSS = [
+
+    # =========================
+    # DOKUMENTY
+    # =========================
+
+    {
+        "id": "siedlce-wss-dokumenty-1",
+        "nazwa": "Dowód tożsamości (dowód osobisty lub paszport)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-2",
+        "nazwa": "Karta przebiegu ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-3",
+        "nazwa": "NIP pracodawcy",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-4",
+        "nazwa": "Grupa krwi i Rh z przeciwciałami odpornościowymi (oryginał)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-5",
+        "nazwa": "Morfologia krwi z ostatnich 6 tygodni",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-6",
+        "nazwa": "Badanie moczu z ostatnich 6 tygodni",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-7",
+        "nazwa": "Wynik badania HBsAg (III trymestr)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-8",
+        "nazwa": "Wynik badania WR wykonanego w ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-9",
+        "nazwa": "Wynik posiewu GBS z przedsionka pochwy i odbytu",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-10",
+        "nazwa": "Wszystkie wyniki badań USG z obecnej ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-11",
+        "nazwa": "Inne istotne wyniki badań i konsultacji specjalistycznych",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-12",
+        "nazwa": "Plan porodu",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-dokumenty-13",
+        "nazwa": "Wynik badania HIV (III trymestr)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MAMY
+    # =========================
+
+    {
+        "id": "siedlce-wss-mama-1",
+        "nazwa": "Wygodna koszula lub dłuższy T-shirt do porodu",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-2",
+        "nazwa": "Koszule umożliwiające karmienie piersią (minimum 2 szt.)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-3",
+        "nazwa": "Szlafrok",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-4",
+        "nazwa": "Klapki",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-5",
+        "nazwa": "Biustonosz do karmienia piersią",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-6",
+        "nazwa": "Jednorazowe podpaski bez kleju",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-7",
+        "nazwa": "Przybory toaletowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-8",
+        "nazwa": "Bezbarwna i bezzapachowa pomadka do nawilżania ust",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-9",
+        "nazwa": "Ręczniki (kąpielowy i zwykły)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-10",
+        "nazwa": "Woda mineralna niegazowana",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-11",
+        "nazwa": "Źródło szybko przyswajalnej energii (np. lizak lub słodki napój)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-12",
+        "nazwa": "Ulubione przedmioty osobiste",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-13",
+        "nazwa": "Majtki poporodowe, najlepiej siatkowe i jednorazowe (5–6 par)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-14",
+        "nazwa": "Wkładki laktacyjne",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-15",
+        "nazwa": "Piłka do masażu typu jeżyk (opcjonalnie)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-16",
+        "nazwa": "Poduszka jasiek (opcjonalnie)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-17",
+        "nazwa": "Rogal do karmienia (opcjonalnie)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-18",
+        "nazwa": "Kółko do siedzenia (opcjonalnie)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-mama-19",
+        "nazwa": "Ubranie na wyjście ze szpitala dostosowane do pogody",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MALUSZKA
+    # =========================
+
+    {
+        "id": "siedlce-wss-maluch-1",
+        "nazwa": "Kaftaniki lub body w rozmiarze 56 lub 62 (5 szt.)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-2",
+        "nazwa": "Śpiochy lub pajacyki (3 szt.)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-3",
+        "nazwa": "Pieluszki tetrowe (5 szt.)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-4",
+        "nazwa": "Bawełniane czapeczki (2 szt.)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-5",
+        "nazwa": "Skarpetki (2 pary)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-6",
+        "nazwa": "Kocyk lub rożek",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-7",
+        "nazwa": "Krem do pielęgnacji pośladków noworodka",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-8",
+        "nazwa": "Wilgotne chusteczki do pielęgnacji",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-9",
+        "nazwa": "Pieluchy jednorazowe",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-10",
+        "nazwa": "Kaftanik lub body na wyjście ze szpitala",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-11",
+        "nazwa": "Czapeczka na wyjście ze szpitala",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-12",
+        "nazwa": "Śpiochy lub pajacyk na wyjście ze szpitala",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-13",
+        "nazwa": "Sweterek lub bluza na wyjście ze szpitala",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-14",
+        "nazwa": "Kocyk, rożek lub becik na wyjście ze szpitala",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-15",
+        "nazwa": "Pieluszki jednorazowe i tetrowe na wypis",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-maluch-16",
+        "nazwa": "Fotelik samochodowy",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA TATY
+    # =========================
+
+    {
+        "id": "siedlce-wss-tata-1",
+        "nazwa": "Wygodne ubranie na zmianę",
+        "kategoria": "Dla Taty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-tata-2",
+        "nazwa": "Buty na zmianę (klapki)",
+        "kategoria": "Dla Taty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "siedlce-wss-tata-3",
+        "nazwa": "Aparat fotograficzny lub kamera (opcjonalnie)",
+        "kategoria": "Dla Taty",
+        "spakowane": False,
+        "przypiete": False
+    }
+]
+
+# =====================================
+# WIELOSPECJALISTYCZNY SZPITAL
+# W OSTROWCU ŚWIĘTOKRZYSKIM
+# =====================================
+
+LISTA_OSTROWIEC_SW = [
+
+    # =========================
+    # DOKUMENTY
+    # =========================
+
+    {
+        "id": "ostrowiec-sw-dokumenty-1",
+        "nazwa": "Karta przebiegu ciąży",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-dokumenty-2",
+        "nazwa": "Wynik oznaczenia grupy krwi",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-dokumenty-3",
+        "nazwa": "Wynik badania USG",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-dokumenty-4",
+        "nazwa": "Ostatni wynik morfologii krwi",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-dokumenty-5",
+        "nazwa": "Ostatni wynik badania moczu",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-dokumenty-6",
+        "nazwa": "Dokumenty z poprzedniego leczenia i konsultacji",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-dokumenty-7",
+        "nazwa": "Wyniki badań na obecność przeciwciał (w przypadku ujemnego czynnika Rh)",
+        "kategoria": "Dokumenty",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MAMY
+    # =========================
+
+    {
+        "id": "ostrowiec-sw-mama-1",
+        "nazwa": "Przybory toaletowe",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-mama-2",
+        "nazwa": "Własne sztućce (opcjonalnie)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-mama-3",
+        "nazwa": "Kubek lub szklanka (opcjonalnie)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-mama-4",
+        "nazwa": "Strój nocny – piżama lub koszula (opcjonalnie)",
+        "kategoria": "Dla Mamy",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MALUSZKA
+    # =========================
+
+    {
+        "id": "ostrowiec-sw-maluch-1",
+        "nazwa": "Kaftaniki bawełniane (5 szt.)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-2",
+        "nazwa": "Czapeczka bez wiązania typu smerfetka (1 szt.)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-3",
+        "nazwa": "Rękawiczki (2 pary)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-4",
+        "nazwa": "Skarpetki (2 pary)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-5",
+        "nazwa": "Pieluszki jednorazowe typu newborn (1 paczka)",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-6",
+        "nazwa": "Wilgotne chusteczki do pielęgnacji",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+
+    # =========================
+    # DLA MALUSZKA – NA WYPIS
+    # =========================
+
+    {
+        "id": "ostrowiec-sw-maluch-7",
+        "nazwa": "Ciepła czapeczka na wypis",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-8",
+        "nazwa": "Sweterek na wypis",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-9",
+        "nazwa": "Śpiwór na wypis",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-10",
+        "nazwa": "Fotelik samochodowy do przewożenia niemowląt",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    },
+    {
+        "id": "ostrowiec-sw-maluch-11",
+        "nazwa": "Grubszy kocyk na wypis",
+        "kategoria": "Dla Maluszka",
+        "spakowane": False,
+        "przypiete": False
+    }
+]
 
 
 
@@ -30998,6 +31563,54 @@ SZPITALE_INFO = {
         ],
         "warto_wiedziec_zrodlo": "https://szpital.zgierz.pl/oddzial-ginekologiczno-polozniczy"
     },
+    "Mazowiecki Szpital Wojewódzki im. św. Jana Pawła II w Siedlcach": {
+        "zapewnia": [],
+        "warto_wiedziec": [
+            "📍 Adres: ul. Poniatowskiego 26, 08-110 Siedlce",
+            "🏥 Oddział znajduje się na I piętrze, wejście od ul. Poniatowskiego.",
+            "☎️ Sekretariat położnictwa: 25 640 35 31",
+            "☎️ Położna oddziałowa: 25 640 35 48",
+            "☎️ Zapisy na kwalifikację do planowego cięcia cesarskiego: 25 640 36 70 (8:00–15:00)",
+            "📧 E-mail: ginekologia@szpital.siedlce.pl",
+            "🛏️ Cztery indywidualne sale porodowe z łazienkami.",
+            "🛁 Możliwość porodu w wodzie.",
+            "💉 Znieczulenie zewnątrzoponowe – w zależności od dostępności anestezjologa.",
+            "🌿 Dostępne metody łagodzenia bólu: Entonox, TENS, masaż, okłady, ćwiczenia oddechowe i imersja wodna.",
+            "🤰 Możliwość korzystania z pozycji wertykalnych podczas porodu.",
+            "🏥 Sala operacyjna do cięć cesarskich przy salach porodowych.",
+            "🛏️ Sale poporodowe jedno- i dwuosobowe z łazienkami.",
+            "👶 System rooming-in – mama i dziecko przebywają razem.",
+            "🤱 Wsparcie w karmieniu piersią i pielęgnacji noworodka.",
+            "❤️ Dostępna pomoc psychologa.",
+            "🎓 Bezpłatna szkoła rodzenia.",
+            "🧺 Wszystkie ubranka i tekstylia dla dziecka, również nowe, należy wcześniej wyprać i wyprasować.",
+            "💍 Szpital zaleca pozostawienie cennej biżuterii w domu.",
+            "💅 Przed porodem szpital zaleca zmycie lakieru z paznokci rąk i nóg, skrócenie paznokci oraz rezygnację z tipsów.",
+            "🌐 Oficjalna strona: https://szpital.siedlce.pl",
+            "📋 Oficjalna lista wyprawkowa została opublikowana 10.11.2026 r. na profilu Rodzę w Wojewódzkim – Siedlce."
+        ],
+        "warto_wiedziec_zrodlo": "Oficjalna strona oddziału: https://szpital.siedlce.pl/oddzialy/oddzial-poloznictwa-ginekologii-i-ginekologii-onkologicznej/ | Oficjalna lista wyprawkowa z 10.11.2026 r.: https://www.facebook.com/photo/?fbid=1005905929253834&set=a.105124489331987"
+    },
+    "Wielospecjalistyczny Szpital w Ostrowcu Świętokrzyskim": {
+        "zapewnia": [],
+        "warto_wiedziec": [
+            "⚠️ Lista wyprawkowa pochodzi z oficjalnej publikacji szpitala z 2022 roku. Jej aktualność na grudzień 2026 r. nie została jeszcze potwierdzona przez placówkę.",
+            "📋 Przed porodem zalecamy kontakt z oddziałem w celu potwierdzenia aktualnych wymagań dotyczących wyprawki.",
+            "🏥 Oddział Ginekologii i Położnictwa – blok C, I piętro.",
+            "☎️ Gabinet lekarski: 41 247 80 00, wew. 211 lub 212.",
+            "☎️ Punkt pielęgniarski: 41 247 80 00, wew. 213 lub 214.",
+            "🏥 Oddział o II stopniu referencyjności.",
+            "👶 Możliwość leczenia wcześniaków od 32. tygodnia ciąży.",
+            "🛏️ Trzy indywidualne sale porodowe, w tym sala porodów rodzinnych.",
+            "🤰 Opieka nad kobietami w ciąży, również w przypadku ciąży powikłanej.",
+            "🏥 Oddział posiada własną izbę przyjęć.",
+            "🩺 Dostępne aparaty USG oraz KTG z analizą komputerową.",
+            "🍴 Pacjentka może zabrać własne sztućce, kubek lub szklankę oraz strój nocny.",
+            "🌐 Oficjalna strona: https://www.zoz.ostrowiec.pl/",
+            "📱 Facebook szpitala: https://www.facebook.com/ZOZOstrowiec/"
+        ],
+        "warto_wiedziec_zrodlo": "Oficjalna strona Oddziału Ginekologii i Położnictwa: https://www.zoz.ostrowiec.pl/ginekologia-i-poloznictwo/ | Lista wyprawkowa: oficjalny profil szpitala na Facebooku, publikacja z 2022 roku: https://www.facebook.com/ZOZOstrowiec/"
+    },
 
 }
 
@@ -31116,6 +31729,8 @@ SZPITALE = {
     "Szpital Powiatowy im. dr Henryka Jordana w Sulęcinie": LISTA_SULECIN,
     "Katowickie Centrum Onkologii": LISTA_KCO,
     "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej-Curie w Zgierzu": LISTA_ZGIERZ,
+    "Mazowiecki Szpital Wojewódzki im. św. Jana Pawła II w Siedlcach": LISTA_SIEDLCE_WSS,
+    "Wielospecjalistyczny Szpital w Ostrowcu Świętokrzyskim": LISTA_OSTROWIEC_SW,
 
 }
 

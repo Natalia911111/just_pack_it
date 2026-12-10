@@ -1741,6 +1741,12 @@ function getHospitalNameInGenitive(hospitalName) {
         "Wojewódzki Szpital Specjalistyczny im. Marii Skłodowskiej-Curie w Zgierzu":
             "Wojewódzkiego Szpitala Specjalistycznego im. Marii Skłodowskiej-Curie w Zgierzu",
 
+        "Mazowiecki Szpital Wojewódzki im. św. Jana Pawła II w Siedlcach":
+            "Mazowieckiego Szpitala Wojewódzkiego im. św. Jana Pawła II w Siedlcach",
+
+        "Wielospecjalistyczny Szpital w Ostrowcu Świętokrzyskim":
+            "Wielospecjalistycznego Szpitala w Ostrowcu Świętokrzyskim",
+
     };
 
     return hospitalNames[hospitalName] || hospitalName;
